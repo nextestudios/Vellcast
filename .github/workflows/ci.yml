@@ -59,7 +59,7 @@ jobs:
             --onlyAllow "MIT;ISC;Apache-2.0;BSD-2-Clause;BSD-3-Clause;0BSD;BlueOak-1.0.0;CC0-1.0;Python-2.0;Unlicense"
 
       # OC-T02: licenças compatíveis, avisos do RustSec, duplicatas e origens.
-      - uses: EmbarkStudios/cargo-deny-action@v2.1.1
+      - uses: EmbarkStudios/cargo-deny-action@v2.1.5
         with:
           command: check licenses advisories bans sources
 
